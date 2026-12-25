@@ -1,0 +1,39 @@
+<?xml version='1.0' encoding='utf-8'?>
+<addons>
+  <addon id="repository.mancsmedia" name="MANCS MEDIA Repository" version="1.0.0" provider-name="MANCS MEDIA">
+    <extension point="xbmc.addon.repository" name="MANCS MEDIA Repository">
+      <dir minversion="19.0.0">
+        <info compressed="false">https://raw.githubusercontent.com/m5dsgfz2ry-collab/mancs-media-kodi/main/addons.xml</info>
+        <checksum>https://raw.githubusercontent.com/m5dsgfz2ry-collab/mancs-media-kodi/main/addons.xml.md5</checksum>
+        <datadir zip="true">https://raw.githubusercontent.com/m5dsgfz2ry-collab/mancs-media-kodi/main/zips/</datadir>
+        <hashes>false</hashes>
+      </dir>
+    </extension>
+    <extension point="xbmc.addon.metadata">
+      <summary lang="en_GB">MANCS MEDIA official setup repository</summary>
+      <description lang="en_GB">Installs and updates the MANCS MEDIA setup and skin builder for Kodi. No third-party scrapers or media are distributed by this repository.</description>
+      <platform>all</platform>
+      <assets>
+        <icon>icon.png</icon>
+      </assets>
+    </extension>
+  </addon>
+  <addon id="script.mancsmedia.setup" name="MANCS MEDIA Setup" version="1.1.0" provider-name="MANCS MEDIA">
+    <requires>
+      <import addon="xbmc.python" version="3.0.1" />
+    </requires>
+    <extension point="xbmc.python.script" library="default.py">
+      <provides>executable</provides>
+    </extension>
+    <extension point="xbmc.addon.metadata">
+      <platform>all</platform>
+      <summary lang="en_GB">MANCS MEDIA home and skin installer for Kodi 21</summary>
+      <description lang="en_GB">Creates a local personalised copy of Kodi's installed Estuary skin. Adds a MANCS MEDIA home, category launcher shortcuts and repository-based installer and red and gold palette. Keeps Kodi's existing native player, settings, library and add-on manager.</description>
+      <license>GPL-2.0-or-later</license>
+      <assets>
+        <icon>resources/icon.png</icon>
+        <fanart>resources/mancs_home.jpg</fanart>
+      </assets>
+    </extension>
+  </addon>
+</addons>

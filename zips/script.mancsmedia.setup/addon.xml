@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<addon id="script.mancsmedia.setup" name="MANCS MEDIA Setup" version="1.1.0" provider-name="MANCS MEDIA">
+  <requires><import addon="xbmc.python" version="3.0.1"/></requires>
+  <extension point="xbmc.python.script" library="default.py">
+    <provides>executable</provides>
+  </extension>
+  <extension point="xbmc.addon.metadata">
+    <platform>all</platform>
+    <summary lang="en_GB">MANCS MEDIA home and skin installer for Kodi 21</summary>
+    <description lang="en_GB">Creates a local personalised copy of Kodi's installed Estuary skin. Adds a MANCS MEDIA home, category launcher shortcuts and repository-based installer and red and gold palette. Keeps Kodi's existing native player, settings, library and add-on manager.</description>
+    <license>GPL-2.0-or-later</license>
+    <assets><icon>resources/icon.png</icon><fanart>resources/mancs_home.jpg</fanart></assets>
+  </extension>
+</addon>
