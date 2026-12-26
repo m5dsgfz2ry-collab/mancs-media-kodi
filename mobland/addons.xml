@@ -1,0 +1,39 @@
+<?xml version='1.0' encoding='utf-8'?>
+<addons>
+  <addon id="repository.mobland.media" name="MOBLAND MEDIA CENTER Repository" version="1.0.0" provider-name="Mobland">
+    <extension point="xbmc.addon.repository" name="MOBLAND MEDIA CENTER Repository">
+      <dir minversion="21.0.0">
+        <info compressed="false">https://raw.githubusercontent.com/m5dsgfz2ry-collab/mancs-media-kodi/main/mobland/addons.xml</info>
+        <checksum>https://raw.githubusercontent.com/m5dsgfz2ry-collab/mancs-media-kodi/main/mobland/addons.xml.md5</checksum>
+        <datadir zip="true">https://raw.githubusercontent.com/m5dsgfz2ry-collab/mancs-media-kodi/main/mobland/zips/</datadir>
+        <hashes>false</hashes>
+      </dir>
+    </extension>
+    <extension point="xbmc.addon.metadata">
+      <summary lang="en_GB">Mobland Media Center Royal Edition repository</summary>
+      <description lang="en_GB">Install and update the personalised Mobland Media Center setup add-on. Creates a separate customised skin from installed Kodi 21 Omega Estuary. No media streams or third-party sources included.</description>
+      <platform>all</platform>
+      <assets>
+        <icon>icon.png</icon>
+      </assets>
+    </extension>
+  </addon>
+  <addon id="script.mobland.setup" name="Mobland Media Center Setup" version="1.0.0" provider-name="Mobland">
+    <requires>
+      <import addon="xbmc.python" version="3.0.1" />
+    </requires>
+    <extension point="xbmc.python.script" library="default.py">
+      <provides>executable</provides>
+    </extension>
+    <extension point="xbmc.addon.metadata">
+      <summary lang="en_GB">Install Mobland Media Center Royal Edition</summary>
+      <description lang="en_GB">Creates a separate customised skin from your locally installed Kodi 21 Omega Estuary files. Uses no internet or external add-on repositories.</description>
+      <platform>all</platform>
+      <assets>
+        <icon>resources/icon.png</icon>
+        <fanart>resources/fanart.jpg</fanart>
+      </assets>
+      <license>GPL-2.0-or-later (setup code); bundled fonts OFL 1.1; user-provided Mobland artwork.</license>
+    </extension>
+  </addon>
+</addons>
