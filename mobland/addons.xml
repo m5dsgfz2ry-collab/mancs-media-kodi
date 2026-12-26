@@ -18,7 +18,7 @@
       </assets>
     </extension>
   </addon>
-  <addon id="script.mobland.setup" name="Mobland Media Center Setup" version="1.0.0" provider-name="Mobland">
+  <addon id="script.mobland.setup" name="Mobland Media Center Setup" version="1.1.0" provider-name="Mobland">
     <requires>
       <import addon="xbmc.python" version="3.0.1" />
     </requires>
@@ -26,8 +26,8 @@
       <provides>executable</provides>
     </extension>
     <extension point="xbmc.addon.metadata">
-      <summary lang="en_GB">Install Mobland Media Center Royal Edition</summary>
-      <description lang="en_GB">Creates a separate customised skin from your locally installed Kodi 21 Omega Estuary files. Uses no internet or external add-on repositories.</description>
+      <summary lang="en_GB">Mobland Media Center Royal Edition setup and repository hub</summary>
+      <description lang="en_GB">Creates a separate personalised skin for Kodi 21 Omega; bootstraps the selected unofficial repository entries with confirmation, and assigns installed add-ons to home sections. No media content or video add-ons are included.</description>
       <platform>all</platform>
       <assets>
         <icon>resources/icon.png</icon>
