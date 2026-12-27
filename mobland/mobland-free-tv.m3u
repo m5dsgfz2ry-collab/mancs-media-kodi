@@ -1,0 +1,25 @@
+#EXTM3U x-tvg-url="https://epgshare01.online/epgshare01/epg_ripper_UK1.xml.gz"
+#EXTINF:-1 tvg-id="Sky.News.HD.uk" tvg-name="Sky News" group-title="Mobland Free TV - News",Sky News
+https://linear417-gb-hls1-prd-ak.cdn.skycdp.com/100e/Content/HLS_001_1080_30/Live/channel(skynews)/index_1080-30.m3u8
+#EXTINF:-1 tvg-id="GB.News.HD.uk" tvg-name="GB News" group-title="Mobland Free TV - News",GB News
+https://live-gbnews.simplestreamcdn.com/live5/gbnews/bitrate1.isml/manifest.m3u8
+#EXTINF:-1 tvg-id="FRANCE.24.HD.uk" tvg-name="France 24 English" group-title="Mobland Free TV - News",France 24 English
+https://live.france24.com/hls/live/2037218/F24_EN_HI_HLS/master_2300.m3u8
+#EXTINF:-1 tvg-id="Al.Jazeera.HD.uk" tvg-name="Al Jazeera English" group-title="Mobland Free TV - News",Al Jazeera English
+https://live-hls-web-aje.getaj.net/AJE/index.m3u8
+#EXTINF:-1 tvg-id="NHK.World.HD.uk" tvg-name="NHK World Japan" group-title="Mobland Free TV - News",NHK World Japan
+https://master.nhkworld.jp/nhkworld-tv/playlist/live.m3u8
+#EXTINF:-1 tvg-id="Arirang.TV.HD.uk" tvg-name="Arirang TV" group-title="Mobland Free TV - News",Arirang TV
+https://amdlive-ch01-ctnd-com.akamaized.net/arirang_1ch/smil:arirang_1ch.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="Bloomberg.HD.uk" tvg-name="Bloomberg Europe" group-title="Mobland Free TV - News",Bloomberg Europe
+https://bloomberg.com/media-manifest/streams/eu.m3u8
+#EXTINF:-1 tvg-id="QVC.HD.uk" tvg-name="QVC UK" group-title="Mobland Free TV - Shopping",QVC UK
+https://qvcuk-live.akamaized.net/hls/live/2097112/qvc/3/3.m3u8
+#EXTINF:-1 tvg-id="QVC.Beauty.uk" tvg-name="QVC Beauty" group-title="Mobland Free TV - Shopping",QVC Beauty
+https://qvcuk-live.akamaized.net/hls/live/2097112/qby/3/3.m3u8
+#EXTINF:-1 tvg-id="QVC.Extra.uk" tvg-name="QVC Extra" group-title="Mobland Free TV - Shopping",QVC Extra
+https://qvcuk-live.akamaized.net/hls/live/2097112/qex/3/3.m3u8
+#EXTINF:-1 tvg-id="QVC.Style.HD.uk" tvg-name="QVC Style" group-title="Mobland Free TV - Shopping",QVC Style
+https://qvcuk-live.akamaized.net/hls/live/2097112/qst/3/3.m3u8
+#EXTINF:-1 tvg-id="TJC.HD.uk" tvg-name="TJC" group-title="Mobland Free TV - Shopping",TJC
+https://cdn-shop-lc-01.akamaized.net/Content/HLS_HLS/Live/channel(TJCOTT)/index.m3u8

@@ -1,0 +1,20 @@
+Mobland Free TV — 12 public live-TV references, assembled 27 December 2026.
+No media is hosted, copied, decrypted, or proxied. Respect broadcaster terms,
+regional restrictions, and applicable TV licensing requirements. Availability
+can change. These HLS links were identified in published channel lists, not
+verified by playing video. No paid sports, film channels or music channels.
+
+Source listings (only selected 12 direct broadcaster/distributor endpoints):
+https://github.com/teleonline/listas/blob/main/README.en.md
+https://github.com/teleonline/listas/blob/main/tv.m3u8
+https://github.com/Free-TV/IPTV/blob/master/playlists/playlist_uk.m3u8
+https://github.com/iptv-org/iptv/blob/master/streams/fr.m3u
+
+EPG: EPGShare01 publishes these files for legal use; the UK1 directory and
+its channel-ID text index were updated 26 December 2026 at 23:38/39 UTC.
+https://epgshare01.online/
+https://epgshare01.online/epgshare01/epg_ripper_UK1.txt
+https://epgshare01.online/epgshare01/epg_ripper_UK1.xml.gz
+Only the 12 corresponding tvg-id values are mapped. No invented programmes.
+The guide is fetched by Kodi directly, using the source's own updates.
+Schedules and stream availability are controlled by their publishers.
