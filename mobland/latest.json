@@ -2,6 +2,7 @@
   "schema": 1,
   "addon_id": "script.mobland.setup",
   "repository_id": "repository.mobland.media",
-  "version": "1.7.0",
+  "version": "1.8.0",
   "repository_version": "1.1.0"
 }
+

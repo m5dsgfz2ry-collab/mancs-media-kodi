@@ -1,7 +1,7 @@
-# MOBLAND MEDIA CENTER — Royal Edition 1.7.0
+# MOBLAND MEDIA CENTER — Royal Edition 1.8.0
 Kodi 21 Omega (21.3 recommended).
 
-Install the repository ZIP, then Add-ons > Install from repository > MOBLAND MEDIA CENTER Repository > Program add-ons > Mobland Media Center Setup. Install/update 1.7.0 and run Complete setup. Switch to Estuary temporarily before rebuilding an active older Mobland skin, and then select Mobland Media Center in Settings > Interface > Skin.
+Install the repository ZIP, then Add-ons > Install from repository > MOBLAND MEDIA CENTER Repository > Program add-ons > Mobland Media Center Setup. Install/update 1.8.0 and run Complete setup. Switch to Estuary temporarily before rebuilding an active older Mobland skin, and then select Mobland Media Center in Settings > Interface > Skin.
 
 Version 1.1 added a Mobland Hub, Live Sports section and 12 selected repository entries. Eight verified repository-only manifests are included; the other four are attempted from the publisher's HTTPS URL. Unavailable or insecure entries are reported. Existing repository folders are not overwritten. User confirmation and Kodi Unknown sources are required. The individual video/music add-ons are not automatically installed. Use media only if authorised.
 
@@ -28,3 +28,6 @@ versioned repository ZIP(s), publish their .zip.sha256 checksums in zips/,
 update addons.xml plus its .md5 and .sha256 files, and update mobland/latest.json
 with the new setup/repository versions in the SAME Git commit. Retain old
 ZIPs and the stable repository URLs. Never publish credentials or device data.
+
+Version 1.8 is the clean repository edition. All previously bundled third-party repository installers/manifests are removed from the current package. No third-party repository is installed by Complete setup. Kodi's official repository and Mobland's update repository remain. In Hub > My repositories / clean up old repositories, disable selected old sources (previously bundled IDs are preselected). Use Kodi's native Uninstall option for full removal. Mobland does not delete installed add-ons, private settings, or manually added repos. You may add your own repository ZIPs in the Hub. A new configurable Real-Debrid home section opens the Account Centre by default. The startup service adds this tab to known unmodified Mobland Home.xml layouts with a backup, reloading only when the active skin is idle at Home. Manually modified layouts are left intact; use Hub > Add / repair Real-Debrid home tab or the usual safe skin rebuild. Existing EPG, account authorisations and home mapping data are not reset. Offline tests only; Shield operation not verified.
+
