@@ -27,3 +27,29 @@ https://qvcuk-live.akamaized.net/hls/live/2097112/qst/master.m3u8
 https://cdn-shop-lc-01.akamaized.net/Content/HLS_HLS/Live/channel(TJCOTT)/index.m3u8
 #EXTINF:-1 tvg-id="Gems.TV.uk" tvg-name="Gems TV" group-title="Mobland Free TV - Shopping",Gems TV
 https://lo3.gemporia.com/abrgemporiaukgfx/smil:livestream.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="BLAZE.uk" tvg-name="BLAZE" group-title="Mobland Free TV - Documentaries",BLAZE
+https://live-blaze-ssai.simplestreamcdn.com/v1/master/774d979dd66704abea7c5b62cb34c6815fda0d35/blaze-live-broadcast-scte/index.m3u8
+#EXTINF:-1 tvg-id="S4C.HD.uk" tvg-name="S4C" group-title="Mobland Free TV - UK TV",S4C
+https://v2.uk.live.s4c-cdn.co.uk/out/v1/S4C/UK_TX/uk_live/uk-tx-hls.m3u8
+#EXTINF:-1 tvg-id="Together.uk" tvg-name="Together TV" group-title="Mobland Free TV - UK TV",Together TV
+https://d1uw9hvdgmm030.cloudfront.net/v1/master/8a60d8d801256399c3819ed2744d4bbee0de11a6/TTV_Website_Desktop/0c33ef5f1fd4407db5f78d488a6718cf/index.m3u8
+#EXTINF:-1 tvg-id="HobbyMaker.uk" tvg-name="HobbyMaker" group-title="Mobland Free TV - Shopping",HobbyMaker
+https://lo3.gemporia.com/abrhobbymakerukgfx/smil:livestreamFullHD.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="Faith.UK.uk" tvg-name="Faith UK" group-title="Mobland Free TV - Faith",Faith UK
+https://faithnow-hls.secdn.net/faithnow-c-channel/play/FaithUK.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="Faith.World.TV.uk" tvg-name="Faith World TV" group-title="Mobland Free TV - Faith",Faith World TV
+https://faithworldtv.abs.tv/1826926230/index.m3u8
+#EXTINF:-1 tvg-id="TBN.UK.uk" tvg-name="TBN UK" group-title="Mobland Free TV - Faith",TBN UK
+https://live-tbn-ssai.simplestreamcdn.com/v1/master/774d979dd66704abea7c5b62cb34c6815fda0d35/tbn-live/manifest.m3u8
+#EXTINF:-1 tvg-id="Islam.Channel.uk" tvg-name="Islam Channel" group-title="Mobland Free TV - Faith",Islam Channel
+https://live.islamchannel.tv/live11/islamtv_english/bitrate1.isml/live.m3u8
+#EXTINF:-1 tvg-id="revelation.uk" tvg-name="Revelation TV" group-title="Mobland Free TV - Faith",Revelation TV
+https://stream.mdc.akamaized.net/live/20260615/ngrp:revelationtvhd.stream_web/playlist.m3u8
+#EXTINF:-1 tvg-id="Iran.Intl.HD.uk" tvg-name="Iran International" group-title="Mobland Free TV - International",Iran International
+https://hlspackager.akamaized.net/live/DB/IRAN_INTERNATIONAL/HLS/IRAN_INTERNATIONAL.m3u8
+#EXTINF:-1 tvg-id="Kanshi.TV.uk" tvg-name="Kanshi TV" group-title="Mobland Free TV - International",Kanshi TV
+https://live.kanshitv.co.uk/mobile/kanshitvkey.m3u8
+#EXTINF:-1 tvg-id="TRT.World.HD.uk" tvg-name="TRT World" group-title="Mobland Free TV - News",TRT World
+https://tv-trtworld.medya.trt.com.tr/master.m3u8
+#EXTINF:-1 tvg-id="Dunya.News.uk" tvg-name="Dunya News UK" group-title="Mobland Free TV - International",Dunya News UK
+https://ukintl.dunyanews.tv/liveuk/ngrp:dunyalive_all/playlist.m3u8

@@ -1,31 +1,39 @@
-MOBLAND FREE TV — curated chan-sky import, version 1.4.0
-
-User-supplied source:
+MOBLAND FREE TV — version 1.5.0
+41 curated channel references, 40 from the supplied source:
 https://github.com/chan-sky/iptv_m3u
-13 exact broadcaster/distributor HLS entries verified in the following
-country files on the master branch:
-https://github.com/chan-sky/iptv_m3u/blob/master/streams/uk.m3u
+Country files on master:
+https://github.com/chan-sky/iptv_m3u/blob/master/streams/cn.m3u
+https://github.com/chan-sky/iptv_m3u/blob/master/streams/de.m3u
 https://github.com/chan-sky/iptv_m3u/blob/master/streams/fr.m3u
-https://github.com/chan-sky/iptv_m3u/blob/master/streams/qa.m3u
 https://github.com/chan-sky/iptv_m3u/blob/master/streams/jp.m3u
 https://github.com/chan-sky/iptv_m3u/blob/master/streams/kr.m3u
+https://github.com/chan-sky/iptv_m3u/blob/master/streams/pk.m3u
+https://github.com/chan-sky/iptv_m3u/blob/master/streams/qa.m3u
+https://github.com/chan-sky/iptv_m3u/blob/master/streams/tr.m3u
+https://github.com/chan-sky/iptv_m3u/blob/master/streams/uk.m3u
+https://github.com/chan-sky/iptv_m3u/blob/master/streams/us.m3u
 
-Sky News is retained from the previous Mobland free-TV configuration:
-https://github.com/teleonline/listas/blob/main/tv.m3u8
+Sky News retained: https://github.com/teleonline/listas/blob/main/tv.m3u8
 
-Only the explicitly selected public broadcaster/distributor HTTPS
-endpoints are imported. The fork includes user-submitted links, so
-Mobland does not import its complete worldwide list, unverified
-mirrors, protected subscriptions, music channels or player directives.
-No media is hosted, copied, decrypted, redistributed or proxied.
-Regional restrictions, broadcaster terms and UK TV licensing apply.
+Broadcaster / licensed free streaming distribution references:
+https://www.blaze.tv/
+https://www.s4c.cymru/en/how-to-watch-s4c/
+https://www.togethertv.com/how-to-watch
+https://www.ebu.ch/news/2026/05/eurovision-sport-expands-onto-fast-platforms-as-ebu-accelerates-platform-strategy
+https://inside.fifa.com/tournament-organisation/commercial/media-releases/fifa-announces-landmark-expansion-across-connected-tv-and-fast-channel
+https://www.broadbandtvnews.com/2026/08/19/great-and-pop-launches-on-tivo/
 
-EPG: EPGShare01 UK1 XMLTV, published for legal use.
-https://epgshare01.online/
+EPGShare01 guide indexes:
 https://epgshare01.online/epgshare01/epg_ripper_UK1.txt
+https://epgshare01.online/epgshare01/epg_ripper_RAKUTEN1.txt
+27 UK guide IDs and 14 UK-region FAST guide IDs are in the current indexes.
+Kodi loads actual guide data directly from the external XMLTV sources:
 https://epgshare01.online/epgshare01/epg_ripper_UK1.xml.gz
-All 14 channel IDs are present in the published channel-ID index.
-Kodi requests the live programme listings directly from the provider.
-No invented schedules, media files or republished EPG data are included.
-Availability and listings are publisher-dependent. No live Shield playback
-test was performed.
+https://epgshare01.online/epgshare01/epg_ripper_RAKUTEN1.xml.gz
+A few FAST channels use the same channel on another licensed distributor;
+programme listings may differ by platform. No invented schedules.
+Only selected public HTTPS broadcaster/distributor URLs are included.
+No paid streams, unverified mirrors, protected music, player directives,
+regional restriction bypasses or media data are included. Channel access
+and programme schedules can change. UK TV licence requirements and
+broadcaster terms apply. No live device test was performed.
