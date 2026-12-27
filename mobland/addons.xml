@@ -18,7 +18,7 @@
       </assets>
     </extension>
   </addon>
-  <addon id="script.mobland.setup" name="Mobland Media Center Setup" version="1.3.0" provider-name="Mobland">
+  <addon id="script.mobland.setup" name="Mobland Media Center Setup" version="1.4.0" provider-name="Mobland">
     <requires>
       <import addon="xbmc.python" version="3.0.1" />
     </requires>
@@ -27,7 +27,7 @@
     </extension>
     <extension point="xbmc.addon.metadata">
       <summary lang="en_GB">Mobland Media Center Royal Edition setup and repository hub</summary>
-      <description lang="en_GB">Creates a separate personalised skin for Kodi 21 Omega; bootstraps the selected unofficial repository entries with confirmation, and assigns installed add-ons to home sections. Music opens the official YouTube Music Android TV app; Live TV opens Kodi TV Guide with a 12-channel free-to-watch starter playlist and external XMLTV guide. No media is hosted or bundled.</description>
+      <description lang="en_GB">Creates a separate personalised skin for Kodi 21 Omega; bootstraps the selected unofficial repository entries with confirmation, and assigns installed add-ons to home sections. Music opens the official YouTube Music Android TV app; Live TV opens Kodi TV Guide with a 14-channel curated chan-sky free-to-watch playlist and external XMLTV guide. No media is hosted or bundled.</description>
       <platform>all</platform>
       <assets>
         <icon>resources/icon.png</icon>
