@@ -1,7 +1,7 @@
-# MOBLAND MEDIA CENTER — Royal Edition 1.6.0
+# MOBLAND MEDIA CENTER — Royal Edition 1.7.0
 Kodi 21 Omega (21.3 recommended).
 
-Install the repository ZIP, then Add-ons > Install from repository > MOBLAND MEDIA CENTER Repository > Program add-ons > Mobland Media Center Setup. Install/update 1.6.0 and run Complete setup. Switch to Estuary temporarily before rebuilding an active older Mobland skin, and then select Mobland Media Center in Settings > Interface > Skin.
+Install the repository ZIP, then Add-ons > Install from repository > MOBLAND MEDIA CENTER Repository > Program add-ons > Mobland Media Center Setup. Install/update 1.7.0 and run Complete setup. Switch to Estuary temporarily before rebuilding an active older Mobland skin, and then select Mobland Media Center in Settings > Interface > Skin.
 
 Version 1.1 added a Mobland Hub, Live Sports section and 12 selected repository entries. Eight verified repository-only manifests are included; the other four are attempted from the publisher's HTTPS URL. Unavailable or insecure entries are reported. Existing repository folders are not overwritten. User confirmation and Kodi Unknown sources are required. The individual video/music add-ons are not automatically installed. Use media only if authorised.
 
@@ -19,3 +19,12 @@ Version 1.5 expands from 14 to 41 curated free-to-watch references (27 UK1 guide
 
 Version 1.6 adds a local Real-Debrid Account Centre. It detects installed shared ResolveURL dependencies and possible individual account settings, opens native authorisation dialogs, and discovers newly added add-ons each time it opens. One ResolveURL authorization may be shared by compatible add-ons using that resolver; independent accounts need their own consent, and unsupported add-ons cannot use Real-Debrid. No user credentials or tokens are collected, shared, read, or published by Mobland. Existing 41-channel EPG, skin and YouTube Music remain unchanged. Offline tests passed; actual Shield login was not tested.
 
+
+Version 1.7 delivers native automatic updates. If Mobland was installed directly from a ZIP, use the current setup add-on's Versions dialog and select 1.7.0 from MOBLAND MEDIA CENTER Repository (not Local cache). This registers the source repository on Kodi, so future updates work. Settings > System > Add-ons > Updates must be set to Install updates automatically, and the setup add-on's Auto-update must be enabled. A lightweight service checks the Mobland release marker at startup and about every 15 minutes while idle. If a new Mobland release is published, it requests a native Kodi repository update; it doesn't download or execute packages itself, or alter update rules. Kodi may update all eligible add-ons according to its own rules. Repository 1.1.0 adds SHA-256 validation for metadata and packages. The installed Hub version appears in its title. Existing skin, Real-Debrid account settings, EPG and home links are retained. Actual Shield installation and network/cache timing have not been tested.
+
+
+Release procedure for future Mobland maintainers: build and validate the
+versioned repository ZIP(s), publish their .zip.sha256 checksums in zips/,
+update addons.xml plus its .md5 and .sha256 files, and update mobland/latest.json
+with the new setup/repository versions in the SAME Git commit. Retain old
+ZIPs and the stable repository URLs. Never publish credentials or device data.

@@ -1,33 +1,34 @@
 <?xml version='1.0' encoding='utf-8'?>
 <addons>
-  <addon id="repository.mobland.media" name="MOBLAND MEDIA CENTER Repository" version="1.0.0" provider-name="Mobland">
+  <addon id="repository.mobland.media" name="MOBLAND MEDIA CENTER Repository" version="1.1.0" provider-name="Mobland">
     <extension point="xbmc.addon.repository" name="MOBLAND MEDIA CENTER Repository">
       <dir minversion="21.0.0">
         <info compressed="false">https://raw.githubusercontent.com/m5dsgfz2ry-collab/mancs-media-kodi/main/mobland/addons.xml</info>
-        <checksum>https://raw.githubusercontent.com/m5dsgfz2ry-collab/mancs-media-kodi/main/mobland/addons.xml.md5</checksum>
+        <checksum verify="sha256">https://raw.githubusercontent.com/m5dsgfz2ry-collab/mancs-media-kodi/main/mobland/addons.xml.sha256</checksum>
         <datadir zip="true">https://raw.githubusercontent.com/m5dsgfz2ry-collab/mancs-media-kodi/main/mobland/zips/</datadir>
-        <hashes>false</hashes>
+        <hashes>sha256</hashes>
       </dir>
     </extension>
     <extension point="xbmc.addon.metadata">
       <summary lang="en_GB">Mobland Media Center Royal Edition repository</summary>
-      <description lang="en_GB">Install and update the personalised Mobland Media Center setup add-on. Creates a separate customised skin from installed Kodi 21 Omega Estuary. No media streams or third-party sources included.</description>
+      <description lang="en_GB">Official Mobland project update repository. Installs and updates the Mobland Media Center setup add-on from the same source using Kodi native update rules with SHA-256 metadata and package checks.</description>
       <platform>all</platform>
       <assets>
         <icon>icon.png</icon>
       </assets>
     </extension>
   </addon>
-  <addon id="script.mobland.setup" name="Mobland Media Center Setup" version="1.6.0" provider-name="Mobland">
+  <addon id="script.mobland.setup" name="Mobland Media Center Setup" version="1.7.0" provider-name="Mobland">
     <requires>
       <import addon="xbmc.python" version="3.0.1" />
     </requires>
     <extension point="xbmc.python.script" library="default.py">
       <provides>executable</provides>
     </extension>
+    <extension point="xbmc.service" library="service.py" />
     <extension point="xbmc.addon.metadata">
       <summary lang="en_GB">Mobland Media Center Royal Edition setup and repository hub</summary>
-      <description lang="en_GB">Creates a separate personalised skin for Kodi 21 Omega; bootstraps the selected unofficial repository entries with confirmation, and assigns installed add-ons to home sections. Music opens the official YouTube Music Android TV app; Live TV opens Kodi TV Guide with 41 curated free-to-watch channel references and two external XMLTV guides. Real-Debrid Account Centre offers native shared-resolver and individual add-on authorisation settings; no credentials are collected. No media is hosted or bundled.</description>
+      <description lang="en_GB">Creates a separate personalised skin for Kodi 21 Omega; bootstraps the selected unofficial repository entries with confirmation, and assigns installed add-ons to home sections. Music opens the official YouTube Music Android TV app; Live TV opens Kodi TV Guide with 41 curated free-to-watch channel references and two external XMLTV guides. Real-Debrid Account Centre offers native shared-resolver and individual add-on authorisation settings; no credentials are collected. Quiet release watcher requests native repository refreshes for newer Mobland versions while Kodi automatic updates are enabled. No media is hosted or bundled.</description>
       <platform>all</platform>
       <assets>
         <icon>resources/icon.png</icon>

@@ -1,14 +1,15 @@
 <?xml version='1.0' encoding='utf-8'?>
-<addon id="script.mobland.setup" name="Mobland Media Center Setup" version="1.6.0" provider-name="Mobland">
+<addon id="script.mobland.setup" name="Mobland Media Center Setup" version="1.7.0" provider-name="Mobland">
   <requires>
     <import addon="xbmc.python" version="3.0.1" />
   </requires>
   <extension point="xbmc.python.script" library="default.py">
     <provides>executable</provides>
   </extension>
+  <extension point="xbmc.service" library="service.py" />
   <extension point="xbmc.addon.metadata">
     <summary lang="en_GB">Mobland Media Center Royal Edition setup and repository hub</summary>
-    <description lang="en_GB">Creates a separate personalised skin for Kodi 21 Omega; bootstraps the selected unofficial repository entries with confirmation, and assigns installed add-ons to home sections. Music opens the official YouTube Music Android TV app; Live TV opens Kodi TV Guide with 41 curated free-to-watch channel references and two external XMLTV guides. Real-Debrid Account Centre offers native shared-resolver and individual add-on authorisation settings; no credentials are collected. No media is hosted or bundled.</description>
+    <description lang="en_GB">Creates a separate personalised skin for Kodi 21 Omega; bootstraps the selected unofficial repository entries with confirmation, and assigns installed add-ons to home sections. Music opens the official YouTube Music Android TV app; Live TV opens Kodi TV Guide with 41 curated free-to-watch channel references and two external XMLTV guides. Real-Debrid Account Centre offers native shared-resolver and individual add-on authorisation settings; no credentials are collected. Quiet release watcher requests native repository refreshes for newer Mobland versions while Kodi automatic updates are enabled. No media is hosted or bundled.</description>
     <platform>all</platform>
     <assets>
       <icon>resources/icon.png</icon>
